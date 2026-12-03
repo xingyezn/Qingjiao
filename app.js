@@ -290,7 +290,10 @@ function renderSourcePage() {
 }
 
 async function init() {
-  const [projectResponse, sourceResponse] = await Promise.all([fetch("data/projects.json"), fetch("data/sources.json")]);
+  const [projectResponse, sourceResponse] = await Promise.all([
+    fetch("data/projects.json", { cache: "no-store" }),
+    fetch("data/sources.json", { cache: "no-store" })
+  ]);
   if (!projectResponse.ok || !sourceResponse.ok) throw new Error("项目数据或来源目录读取失败");
   const projectData = await projectResponse.json();
   const sourceData = await sourceResponse.json();
@@ -298,7 +301,11 @@ async function init() {
   projectRecords = projects.filter((project) => project.recordType !== "official-source-index");
   populateYearOptions();
   document.querySelector("#totalCount").textContent = projectRecords.length;
-  document.querySelector("#lastVerified").textContent = projectData.lastVerified || "—";
+  const latestProjectCheck = projects.reduce((latest, project) => {
+    const checkedAt = project.checkedAt || project.sourceCheckedAt;
+    return checkedAt && checkedAt > latest ? checkedAt : latest;
+  }, "");
+  document.querySelector("#lastVerified").textContent = latestProjectCheck || projectData.lastVerified || "—";
   populateOptions([...new Set([...projects.map((project) => project.region), ...sourceData.sources.map((source) => source.region)])]);
   renderCoverage();
   renderActiveProjects();
