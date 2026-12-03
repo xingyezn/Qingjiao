@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-10-26",
+  "lastVerified": "2026-12-03",
   "notice": "申报时间、资格条件和附件以项目主办单位最新通知为准；“已截止/参考”条目用于查看项目体系，不代表当前仍可申报。",
   "projects": [
     {
@@ -8295,6 +8295,87 @@
         "decision": "approved",
         "rulesVersion": 5,
         "reviewedAt": "2026-10-26T15:46:07+00:00"
+      }
+    },
+    {
+      "id": "national-photovoltaic-materials-equipment-2026-first",
+      "name": "国家重点研发计划“光伏关键新材料和设备的技术研究”重点专项2026年度第一批公开项目",
+      "year": 2026,
+      "region": "国家级",
+      "category": "natural-science",
+      "level": "国家级",
+      "host": "通威股份有限公司",
+      "summary": "国家重点研发计划重点专项第一批公开项目；项目牵头单位网上填报时间为2026年12月3日8时至2027年1月31日16时。",
+      "status": "open",
+      "statusText": "申报中（系统截止2027-01-31 16:00）",
+      "publishedAt": "2026-12-02",
+      "startAt": "2026-12-03",
+      "startTime": "08:00",
+      "deadline": "2027-01-31",
+      "deadlineTime": "16:00",
+      "sourceUrl": "https://service.most.gov.cn/kjjh_tztg_all/20261202/5947.html",
+      "checkedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-12-03",
+      "sourceType": "government",
+      "sourceInstitution": "国家科技管理信息系统公共服务平台（通威股份有限公司发布）",
+      "automaticReview": {
+        "decision": "approved",
+        "rulesVersion": 5,
+        "reviewedAt": "2026-12-03T08:40:00+00:00"
+      }
+    },
+    {
+      "id": "national-radioisotope-drug-research-2026-first",
+      "name": "国家重点研发计划“放射性同位素及药物体系性攻关”重点专项2026年度第一批项目",
+      "year": 2026,
+      "region": "国家级",
+      "category": "natural-science",
+      "level": "国家级",
+      "host": "中国工程物理研究院",
+      "summary": "国家重点研发计划重点专项第一批项目；项目申报单位网上填报时间为2026年12月4日8时至2027年1月25日16时。",
+      "status": "upcoming",
+      "statusText": "即将开放（2026-12-04 08:00）",
+      "publishedAt": "2026-12-01",
+      "startAt": "2026-12-04",
+      "startTime": "08:00",
+      "deadline": "2027-01-25",
+      "deadlineTime": "16:00",
+      "sourceUrl": "https://service.most.gov.cn/kjjh_tztg_all/20261201/5950.html",
+      "checkedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-12-03",
+      "sourceType": "government",
+      "sourceInstitution": "国家科技管理信息系统公共服务平台（中国工程物理研究院发布）",
+      "automaticReview": {
+        "decision": "approved",
+        "rulesVersion": 5,
+        "reviewedAt": "2026-12-03T08:40:00+00:00"
+      }
+    },
+    {
+      "id": "national-trusted-blockchain-network-2026",
+      "name": "国家重点研发计划“高可信区块链网络”重点专项2026年度项目",
+      "year": 2026,
+      "region": "国家级",
+      "category": "natural-science",
+      "level": "国家级",
+      "host": "北京国家区块链技术创新中心",
+      "summary": "国家重点研发计划重点专项；项目申报受理时间为2026年12月10日12时至2027年1月5日16时。",
+      "status": "upcoming",
+      "statusText": "即将开放（2026-12-10 12:00）",
+      "publishedAt": "2026-12-02",
+      "startAt": "2026-12-10",
+      "startTime": "12:00",
+      "deadline": "2027-01-05",
+      "deadlineTime": "16:00",
+      "sourceUrl": "https://service.most.gov.cn/kjjh_tztg_all/20261202/5951.html",
+      "checkedAt": "2026-12-03",
+      "sourceCheckedAt": "2026-12-03",
+      "sourceType": "government",
+      "sourceInstitution": "国家科技管理信息系统公共服务平台（北京国家区块链技术创新中心发布）",
+      "automaticReview": {
+        "decision": "approved",
+        "rulesVersion": 5,
+        "reviewedAt": "2026-12-03T08:40:00+00:00"
       }
     },
     {
