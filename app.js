@@ -320,6 +320,31 @@ async function init() {
   restoreRegionPreference();
 }
 
+const shareDialog = document.querySelector("#shareDialog");
+const shareLink = document.querySelector("#shareLink");
+const shareStatus = document.querySelector("#shareStatus");
+
+document.querySelector("#shareButton").addEventListener("click", () => {
+  shareStatus.textContent = "";
+  shareDialog.showModal();
+});
+
+document.querySelector("#copyShareLink").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(shareLink.value);
+  } catch {
+    shareLink.focus();
+    shareLink.select();
+    shareStatus.textContent = "链接已选中，请手动复制。";
+    try {
+      if (!document.execCommand("copy")) return;
+    } catch {
+      return;
+    }
+  }
+  shareStatus.textContent = "链接已复制";
+});
+
 document.querySelector("#themeToggle").addEventListener("click", () => {
   const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
   document.documentElement.dataset.theme = next;

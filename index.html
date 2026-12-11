@@ -17,16 +17,53 @@
     .location-pref{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 16px;margin:20px 0;border:1px solid var(--line);border-radius:13px;background:var(--panel)}.location-pref strong{display:block}.location-pref p{margin:2px 0 0;color:var(--muted);font-size:12px}.location-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.location-controls label{font-size:12px;color:var(--muted)}.location-controls select{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:7px 9px;min-width:120px}
     @media(max-width:800px){.hero-inner{grid-template-columns:1fr}.coverage{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.source-list{grid-template-columns:1fr 1fr}}
     @media(max-width:520px){.wrap{padding:0 15px}.nav .brand strong{font-size:14px}.nav{gap:9px}.hero{padding-top:38px}.hero-stats{gap:6px}.stat{padding:11px}.coverage{gap:8px}.coverage-card{padding:12px}.filters{grid-template-columns:1fr}.source-list{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.location-pref{align-items:flex-start;flex-direction:column}}
+    #shareButton{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;color:var(--green)}
+    .share-dialog{width:min(360px,calc(100% - 32px));padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);box-shadow:var(--shadow)}
+    .share-dialog::backdrop{background:#030910aa}
+    .share-heading,.share-link-row{display:flex;align-items:center;gap:8px}
+    .share-heading{justify-content:space-between}.share-heading h2{margin:0;font-size:20px}
+    .share-close{width:44px;height:44px;font-size:24px;line-height:1}
+    .share-dialog figure{margin:16px 0 24px;text-align:center}
+    .share-dialog img{display:block;max-width:100%;height:auto;margin:auto;border-radius:8px;image-rendering:pixelated}
+    .share-dialog figcaption,.share-dialog label,.share-status{font-size:13px;color:var(--muted)}
+    .share-dialog figcaption{margin-top:8px}.share-dialog label{display:block;margin-bottom:6px}
+    .share-link-row input{min-width:0;flex:1;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:14px}
+    .share-link-row button{min-height:44px;white-space:nowrap;background:var(--green);color:var(--bg);font-weight:600}
+    .share-status{margin:8px 0 0}.share-status:empty{margin:0}
+    #shareButton:hover,.share-dialog button:hover{border-color:var(--green)}
+    #shareButton:focus-visible,.share-dialog :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+    @media(max-width:520px){#shareButton span{display:none}.nav{gap:6px}.nav .button,.nav button{padding-inline:8px}}
+    @media(max-width:380px){.nav .brand strong{display:none}}
   </style>
 </head>
 <body>
   <header><div class="wrap nav">
-    <a class="brand" href="./"><img src="logo.png" alt=""><strong>青椒之梯</strong></a>
+    <a class="brand" href="./" aria-label="青椒之梯首页"><img src="logo.png" alt=""><strong>青椒之梯</strong></a>
     <span class="nav-spacer"></span>
     <a class="button" href="#projects">项目库</a>
     <a class="button" href="#sources">权威来源</a>
     <button id="themeToggle" aria-label="切换明暗主题">☼</button>
+    <button id="shareButton" type="button" aria-label="分享" aria-haspopup="dialog" aria-controls="shareDialog">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/></svg>
+      <span>分享</span>
+    </button>
   </div></header>
+  <dialog id="shareDialog" class="share-dialog" aria-labelledby="shareTitle">
+    <div class="share-heading">
+      <h2 id="shareTitle">分享青椒之梯</h2>
+      <form method="dialog"><button class="button share-close" aria-label="关闭" autofocus>×</button></form>
+    </div>
+    <figure>
+      <img src="share-qr.png" width="185" height="185" loading="lazy" alt="青椒之梯首页二维码">
+      <figcaption>用手机扫码打开青椒之梯</figcaption>
+    </figure>
+    <label for="shareLink">分享链接</label>
+    <div class="share-link-row">
+      <input id="shareLink" type="url" readonly value="https://xingyezn.github.io/Qingjiao/">
+      <button class="button" id="copyShareLink" type="button">复制链接</button>
+    </div>
+    <p class="share-status" id="shareStatus" role="status"></p>
+  </dialog>
   <main class="wrap">
     <section class="hero">
       <div class="hero-inner">
