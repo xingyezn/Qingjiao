@@ -705,13 +705,15 @@
     {
       "id": "fujian-natural-science",
       "region": "福建省",
-      "host": "福建省科技主管部门（自然科学/基础研究公告）",
-      "url": "https://kjt.fujian.gov.cn/",
+      "host": "福建省科学技术厅",
+      "url": "https://kjt.fujian.gov.cn/xxgk/tzgg/",
       "keywords": [
         "自然科学基金",
         "基础研究",
         "科技计划项目",
-        "科学研究计划"
+        "科学研究计划",
+        "科技重大专项",
+        "科技特派团"
       ]
     },
     {
@@ -1705,7 +1707,7 @@
       "id": "scu-social",
       "region": "四川省",
       "host": "四川大学社会科学研究处",
-      "url": "https://ssd.scu.edu.cn/kyxm/xmsb/15.htm",
+      "url": "https://ssd.scu.edu.cn/kyxm/xmsb.htm",
       "sourceType": "university",
       "officialDomain": "scu.edu.cn",
       "keywords": [
@@ -4060,6 +4062,39 @@
       "sourceType": "university",
       "sourceInstitution": "新疆教育科学研究院",
       "officialDomain": "xj.edu.cn"
+    },
+    {
+      "id": "national-most-notices",
+      "region": "国家级",
+      "host": "国家科技管理信息系统公共服务平台",
+      "url": "https://service.most.gov.cn/kjjh_tztg/",
+      "keywords": [
+        "国家重点研发计划",
+        "国家科技重大专项",
+        "申报指南",
+        "揭榜挂帅"
+      ]
+    },
+    {
+      "id": "shenzhen-housing-notices",
+      "region": "广东省",
+      "host": "深圳市住房和建设局",
+      "url": "https://zjj.sz.gov.cn/gcjs/tzgg/",
+      "keywords": [
+        "广东省住房和城乡建设厅",
+        "科技创新计划项目"
+      ]
+    },
+    {
+      "id": "liaoning-agriculture-notices",
+      "region": "辽宁省",
+      "host": "辽宁省农业农村厅",
+      "url": "https://nync.ln.gov.cn/nync/index/tzgg/",
+      "keywords": [
+        "兴辽英才计划",
+        "科技项目",
+        "农业专家"
+      ]
     }
   ]
 }
